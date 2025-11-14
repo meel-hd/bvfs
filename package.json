@@ -1,0 +1,30 @@
+{
+  "name": "bvfs",
+  "version": "1.0.0",
+  "description": "A zero-dependency virtual filesystem for browsers using IndexedDB, caching, and optional encryption.",
+  "type": "module",
+  "main": "src/bvfs.js",
+  "exports": {
+    ".": "./src/bvfs.js"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "fake-indexeddb": "^5.0.2"
+  }
+  "keywords": [
+    "filesystem",
+    "indexeddb",
+    "browser",
+    "storage",
+    "vfs",
+    "encryption"
+  ],
+  "author": "Mehdi El Oualy",
+  "license": "MIT"
+}

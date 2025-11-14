@@ -1,10 +1,9 @@
 # BVFS
-Browser Virtual File System.
-<div style="background: #f00000; color: white; margin: 10px 0;">
-<center>Only a Concept</center>
-</div>
-A zero-dependency virtual filesystem for browsers.  
-Uses **IndexedDB** for persistence, an in-memory cache for performance, and supports **directories, metadata, and optional encryption**.
+Browser Virtual File System. 
+
+- **Only a Concept**
+
+A zero-dependency virtual filesystem for browsers. Uses **IndexedDB** for persistence, an in-memory cache for performance, and supports **directories, metadata, and optional encryption**.
 
 ## Features
 - Persistent storage via IndexedDB
@@ -17,7 +16,8 @@ Uses **IndexedDB** for persistence, an in-memory cache for performance, and supp
 ## Installation
 
 ```bash
-npm install bvfs
+# Unpublished, include files manually
+# npm install bvfs 
 ```
 
 ## Usage
